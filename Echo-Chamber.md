@@ -10,6 +10,8 @@
 
 ### Del Vicario, Michela, et al. "The spreading of misinformation online." Proceedings of the national academy of Sciences 113.3 (2016): 554-559. [pdf](https://www.pnas.org/doi/abs/10.1073/pnas.1517441113)
 
+### Garrett, R. Kelly. "Echo chambers online?: Politically motivated selective exposure among Internet news users." Journal of computer-mediated communication 14.2 (2009): 265-285. [pdf](https://academic.oup.com/jcmc/article/14/2/265/4582957?login=false)
+
 ### Cinus, Federico, et al. "The effect of people recommenders on echo chambers and polarization." Proceedings of the International AAAI Conference on Web and Social Media. Vol. 16. 2022. [pdf](https://ojs.aaai.org/index.php/ICWSM/article/view/19275)
 
 ### Efstratiou, Alexandros, et al. "Non-polar opposites: analyzing the relationship between echo chambers and hostile intergroup interactions on Reddit." Proceedings of the International AAAI Conference on Web and Social Media. Vol. 17. 2023. [pdf](https://ojs.aaai.org/index.php/ICWSM/article/view/22138)
