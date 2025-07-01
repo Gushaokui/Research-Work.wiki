@@ -44,7 +44,7 @@
 
 ### Reuters RCV1-v2 is a huge dataset that consists of Reuters newswire stories with 794,414 training and 10,000 testing cases. [link](http://trec.nist.gov/data/reuters/reuters.html)
 
-### Reuters-21578, Reuters for short, contains about 10,000 documents. http://www.daviddlewis.com/resources/testcollections/reuters21578/
+### Reuters-21578, Reuters for short, contains about 10,000 documents. [link](http://www.daviddlewis.com/resources/testcollections/reuters21578/)
 
 ### Wikitext-103 is a version of WikiText dataset, which includes about 28500 articles from Good and Featured section on Wikipedia. [pdf](https://arxiv.org/abs/1609.07843)
 
